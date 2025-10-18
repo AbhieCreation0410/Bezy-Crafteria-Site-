@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeZy Crafteria - Handmade Beads & Souvenirs</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f9f9f9; }
+        h1 { color: #333; text-align: center; }
+        .item { border: 1px solid #ddd; padding: 15px; margin: 10px 0; background-color: white; border-radius: 5px; }
+        .price { font-weight: bold; color: #e74c3c; }
+        .buy-button { background-color: #4CAF50; color: white; padding: 10px; border: none; cursor: pointer; }
+        .buy-button:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to BeZy Crafteria</h1>
+    <p>Explore unique, handcrafted handmade beads and souvenirs perfect for gifts or personal use. All prices in Philippine Peso (PHP), affordable for students and friends. Contact me at [your-email@example.com] to purchase.</p>
+
+    <div class="item">
+        <h2>Glass Bead Necklace</h2>
+        <p>Hand-blown glass beads in vibrant colors, strung on a leather cord. Perfect for everyday wear.</p>
+        <p class="price">₱150</p>
+        <button class="buy-button">Buy Now</button>
+    </div>
+
+    <div class="item">
+        <h2>Wooden Bead Bracelet</h2>
+        <p>Polished wooden beads with engraved patterns, adjustable size.</p>
+        <p class="price">₱80</p>
+        <button class="buy-button">Buy Now</button>
+    </div>
+
+    <div class="item">
+        <h2>Crystal Bead Earrings</h2>
+        <p>Sparkling crystal beads dangling from silver hooks. Hypoallergenic.</p>
+        <p class="price">₱120</p>
+        <button class="buy-button">Buy Now</button>
+    </div>
+
+    <div class="item">
+        <h2>Leather Souvenir Keychain</h2>
+        <p>Hand-tooled leather with a custom engraved design, ideal for travelers.</p>
+        <p class="price">₱50</p>
+        <button class="buy-button">Buy Now</button>
+    </div>
+
+    <div class="item">
+        <h2>Beaded Dreamcatcher</h2>
+        <p>Feather and bead-decorated dreamcatcher, handmade with natural materials.</p>
+        <p class="price">₱200</p>
+        <button class="buy-button">Buy Now</button>
+    </div>
+
+    <div class="item">
+        <h2>Porcelain Bead Set</h2>
+        <p>Set of 50 assorted porcelain beads for crafting your own jewelry.</p>
+        <p class="price">₱100</p>
+        <button class="buy-button">Buy Now</button>
+    </div>
+
+    <div class="item">
+        <h2>Metal Bead Anklet</h2>
+        <p>Antique-style metal beads on a chain, adjustable length.</p>
+        <p class="price">₱130</p>
+        <button class="buy-button">Buy Now</button>
+    </div>
+
+    <div class="item">
+        <h2>Embroidered Souvenir Patch</h2>
+        <p>Hand-embroidered fabric patch with local motifs, great for jackets or bags.</p>
+        <p class="price">₱60</p>
+        <button class="buy-button">Buy Now</button>
+    </div>
+
+    <div class="item">
+        <h2>Beaded Wall Hanging</h2>
+        <p>Colorful beaded tapestry, perfect for home decor.</p>
+        <p class="price">₱250</p>
+        <button class="buy-button">Buy Now</button>
+    </div>
+
+    <div class="item">
+        <h2>Stone Bead Ring</h2>
+        <p>Natural stone beads set in a silver band, one size fits most.</p>
+        <p class="price">₱70</p>
+        <button class="buy-button">Buy Now</button>
+    </div>
+
+    <footer style="text-align: center; margin-top: 20px;">
+        <p>&copy; 2023 BeZy Crafteria. All rights reserved.</p>
+    </footer>
+</body>
+</html>
